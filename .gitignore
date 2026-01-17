@@ -1,0 +1,21 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+UserSettings/
+obj/
+.vs/
+
+# Visual Studio / Rider
+*.csproj
+*.sln
+*.user
+*.vsconfig
+
+# Builds
+[Bb]uild/
+[Bb]uilds/
+
+# OS
+.DS_Store
+Thumbs.db
